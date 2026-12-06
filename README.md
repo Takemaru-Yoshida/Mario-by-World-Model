@@ -7,6 +7,10 @@ DreamerV3 系の世界モデルエージェントで、Super Mario Bros の Worl
 
 クリア動画（決定論的方策、266 step）: [`assets/clear_deterministic.mp4`](assets/clear_deterministic.mp4)
 
+評価動画は下の表と同じ 50 エピソード分すべてを収録しています（ファイル名は `ep番号_x到達位置[_FLAG].mp4`）。
+- [`assets/videos/deterministic/`](assets/videos/deterministic/): 決定論的方策、50 本（すべてクリア）
+- [`assets/videos/sampling/`](assets/videos/sampling/): 方策からサンプリング、50 本（失敗 4 本: `ep13_x2471`、`ep40_x1786`、`ep42_x809`、`ep45_x809`）
+
 ## 結果
 
 同じ 50 エピソード（評価シード 100、ε = 0、CPU）での成績です。
@@ -141,6 +145,7 @@ train_dreamer.py     学習
 evaluate_dreamer.py  評価・動画保存
 dream_dreamer.py     世界モデルの想像の可視化
 checkpoints/agent_final.pt  最新モデル（v19_cons2、約 72 MB。optimizer の状態は含まない）
+assets/videos/      評価動画（deterministic/ と sampling/ に各 50 本）
 ```
 
 ## 既知の限界
