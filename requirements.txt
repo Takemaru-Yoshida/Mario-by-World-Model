@@ -1,0 +1,9 @@
+# 動作確認環境: Python 3.9 / macOS (Apple Silicon, MPS)
+torch==2.8.0
+numpy==1.26.4          # gym 0.25 は NumPy 2 非対応
+gym==0.25.2
+gym-super-mario-bros==7.4.0
+nes-py==8.2.1
+opencv-python
+matplotlib
+pytest
